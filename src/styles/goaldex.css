@@ -61,6 +61,7 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
     transition: height .22s ease, top .22s ease, max-width .22s ease, background .22s ease;
     width: 100%;
   }
+  .nav-header { display: none; }
   .dark-theme .desktop-navigation { background: rgba(12, 12, 12, .97); box-shadow: 0 5px 18px rgba(0,0,0,.22); }
   .desktop-navigation.is-compact { height: 58px; max-width: none; top: 0; }
   .desktop-navigation.scroll-down, .desktop-navigation.scroll-up { box-shadow: 0 5px 18px rgba(0,0,0,.06); }
@@ -202,6 +203,7 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
     box-shadow: 0 5px 18px rgba(0,0,0,.06); height: 60px; left: 0; padding: 0 var(--page-gutter);
     right: 0; top: 0; transition: height .2s ease;
   }
+  .mobile-navigation { justify-content: flex-end; }
   .dark-theme .mobile-navigation { background: rgba(12,12,12,.98); box-shadow: 0 5px 18px rgba(0,0,0,.22); }
   .mobile-navigation.is-compact { height: 54px; left: 0; right: 0; top: 0; }
   .mobile-navigation.is-open { border-radius: 0; }
