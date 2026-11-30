@@ -99,7 +99,18 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 }
 .hero-copy { margin-inline: auto; max-width: 1000px; }
 .eyebrow { border: 0; color: var(--muted); display: inline-flex; font-family: var(--font-mono); font-size: .68rem; letter-spacing: .12em; padding: 9px 14px; text-transform: uppercase; }
-.eyebrow span { background: var(--gd-mint); box-shadow: 0 0 0 5px rgba(127,127,127,.12); }
+.eyebrow span {
+  animation: status-dot-pulse 1.8s ease-out infinite;
+  background: #2da44e;
+  box-shadow: 0 0 0 4px rgba(45,164,78,.14);
+}
+@keyframes status-dot-pulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(45,164,78,.16); }
+  55% { box-shadow: 0 0 0 8px rgba(45,164,78,.02); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eyebrow span { animation: none; }
+}
 .hero h1 { font-size: clamp(3.6rem, 9vw, 8.5rem); font-weight: 700; letter-spacing: -.075em; line-height: .9; margin: 26px 0 22px; }
 .hero h1 em { color: var(--accent); font-family: var(--font-display); font-style: normal; font-weight: 600; }
 .hero-subtitle { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.45rem); line-height: 1.55; margin: 0 auto; max-width: 760px; }
