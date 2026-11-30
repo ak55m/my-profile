@@ -36,7 +36,6 @@ const Startup = () => {
         "Location-based discovery",
         "Seller verification system"
       ],
-      reason: "Discontinued due to larger companies entering the local commerce space"
     }
   ];
 
@@ -98,13 +97,6 @@ const Startup = () => {
               </div>
               
               <p className="project-description">{startup.description}</p>
-              
-              {startup.reason && (
-                <div className="startup-reason">
-                  <strong>Reason for Closure: </strong>
-                  <span>{startup.reason}</span>
-                </div>
-              )}
               
               <div className="startup-detail">
                 <strong>Role: </strong>

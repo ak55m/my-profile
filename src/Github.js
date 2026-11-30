@@ -103,6 +103,21 @@ const Github = () => {
             </div>
           </div>
 
+          <section className="github-contribution-panel" aria-labelledby="github-contributions-title">
+            <div className="github-contribution-heading">
+              <h3 id="github-contributions-title">Contribution activity</h3>
+              <span>Past year</span>
+            </div>
+            <div className="github-contribution-scroll">
+              <img
+                className="github-contribution-heatmap"
+                src={`https://ghchart.rshah.org/2da44e/${GITHUB_USERNAME}`}
+                alt={`GitHub contribution heatmap for ${GITHUB_USERNAME} over the past year`}
+                loading="lazy"
+              />
+            </div>
+          </section>
+
           <div style={{ textAlign: 'center', marginTop: 16 }}>
             <a className="project-link" href={`https://github.com/${GITHUB_USERNAME}`} target="_blank" rel="noopener noreferrer">
               View GitHub Profile

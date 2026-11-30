@@ -129,6 +129,8 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 .scientist-visual .photo-frame img { filter: grayscale(72%) contrast(1.04); }
 .about-panel { border-top: 1px solid var(--line); margin: 0 auto; max-width: 980px; padding: 28px 0 0; text-align: left; }
 .about-panel > p:not(.section-kicker) { font-family: var(--font-display); font-size: clamp(1.45rem, 3vw, 2.35rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.38; }
+.about-panel a { color: inherit; text-decoration-color: var(--line); text-underline-offset: .16em; transition: text-decoration-color .2s ease; }
+.about-panel a:hover { text-decoration-color: var(--ink); }
 .section-kicker, .eyebrow, .contact-label { color: var(--muted); font-family: var(--font-mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; }
 .research-path { border-top: 1px solid var(--line); gap: clamp(10px, 2vw, 28px); margin-top: 32px; padding-top: 22px; }
 .path-number, .publication-index { color: var(--accent); font-family: var(--font-mono); }
@@ -246,6 +248,20 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 }
 .dark-theme .github-page .skill-name, .dark-theme .github-page .skill-level,
 .dark-theme .github-language-panel h3 { color: var(--ink); }
+.github-contribution-panel {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--gd-radius);
+  margin-top: 16px; padding: 20px;
+}
+.github-contribution-heading { align-items: baseline; display: flex; gap: 12px; justify-content: space-between; }
+.github-contribution-heading h3 { color: var(--ink); font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin: 0; }
+.github-contribution-heading span { color: var(--muted); font-family: var(--font-mono); font-size: .65rem; }
+.github-contribution-scroll { overflow-x: auto; }
+.github-contribution-heatmap { display: block; height: auto; margin: 18px auto 0; max-width: 100%; width: 663px; }
+.dark-theme .github-contribution-heatmap { filter: brightness(.78) saturate(1.2); }
+@media (max-width: 560px) {
+  .github-contribution-panel { padding: 17px 14px; }
+  .github-contribution-heatmap { max-width: none; }
+}
 .startup-status.is-active, .dark-theme .startup-status.is-active { background: rgba(127,127,127,.14); color: var(--ink); }
 .startup-status.is-defunct, .dark-theme .startup-status.is-defunct { background: rgba(127,127,127,.08); color: var(--muted); }
 .startup-highlight, .startup-reason, .startup-metrics { background: rgba(127,127,127,.08); border-color: var(--line); }
