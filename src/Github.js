@@ -93,15 +93,18 @@ const Github = () => {
             </div>
           </div>
 
-          <div className="section-container github-language-panel" style={{ padding: 16 }}>
-            <h3 style={{ textAlign: 'center', marginTop: 0, marginBottom: 12 }}>Top Languages</h3>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
-              {summary.topLangList.length === 0 && <span>No language data</span>}
-              {summary.topLangList.map(([lang, count]) => (
-                <span key={lang} className="tech-tag">{lang} ({count})</span>
-              ))}
-            </div>
-          </div>
+          <section className="github-language-panel" aria-labelledby="github-languages-title">
+            <h3 id="github-languages-title">Top Languages</h3>
+            {summary.topLangList.length === 0 ? (
+              <p className="github-language-empty">No language data available.</p>
+            ) : (
+              <ul className="github-language-list">
+                {summary.topLangList.map(([lang]) => (
+                  <li className="github-language-chip" key={lang}>{lang}</li>
+                ))}
+              </ul>
+            )}
+          </section>
 
           <section className="github-contribution-panel" aria-labelledby="github-contributions-title">
             <div className="github-contribution-heading">

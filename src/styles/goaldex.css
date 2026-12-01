@@ -248,6 +248,11 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 }
 .dark-theme .github-page .skill-name, .dark-theme .github-page .skill-level,
 .dark-theme .github-language-panel h3 { color: var(--ink); }
+.github-page .github-language-panel { margin-top: 16px; padding: 20px; }
+.github-page .github-language-panel h3 { color: var(--ink); font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin: 0 0 14px; text-align: left; }
+.github-language-list { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; margin: 0; padding: 0; }
+.github-language-chip { background: rgba(127,127,127,.06); border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: .82rem; line-height: 1.45; padding: 10px 16px; }
+.github-language-empty { color: var(--muted); font-size: .85rem; margin: 0; }
 .github-contribution-panel {
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--gd-radius);
   margin-top: 16px; padding: 20px;
@@ -265,6 +270,10 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 .startup-status.is-active, .dark-theme .startup-status.is-active { background: rgba(127,127,127,.14); color: var(--ink); }
 .startup-status.is-defunct, .dark-theme .startup-status.is-defunct { background: rgba(127,127,127,.08); color: var(--muted); }
 .startup-highlight, .startup-reason, .startup-metrics { background: rgba(127,127,127,.08); border-color: var(--line); }
+.startup-tech-stack { margin-top: 18px; }
+.startup-tech-label { color: var(--muted); font-family: var(--font-mono); font-size: .65rem; letter-spacing: .08em; margin: 0 0 9px; text-transform: uppercase; }
+.startup-page .project-tech { align-items: flex-start; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.startup-page .project-tech .tech-tag { display: inline-flex; line-height: 1.45; max-width: 100%; overflow-wrap: anywhere; padding: 10px 15px; white-space: normal; }
 .light-theme .desktop-navigation .nav-item:hover, .light-theme .desktop-navigation .nav-item.active,
 .light-theme .mobile-nav-item:hover, .light-theme .mobile-nav-item.active { background: rgba(0,0,0,.08); border-radius: 999px; color: var(--ink); }
 .dark-theme .desktop-navigation .nav-item:hover, .dark-theme .desktop-navigation .nav-item.active,

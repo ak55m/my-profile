@@ -112,10 +112,13 @@ const Startup = () => {
                 </ul>
               </div>
               
-              <div className="project-tech">
-                {startup.technologies.map((tech) => (
-                  <span key={tech} className="tech-tag">{tech}</span>
-                ))}
+              <div className="startup-tech-stack">
+                <p className="startup-tech-label">Technologies</p>
+                <div className="project-tech">
+                  {startup.technologies.map((tech) => (
+                    <span key={tech} className="tech-tag">{tech}</span>
+                  ))}
+                </div>
               </div>
               
               {startup.highlight && (
