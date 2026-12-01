@@ -272,7 +272,7 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 .startup-tech-stack { margin-top: 18px; }
 .startup-tech-label { color: var(--muted); font-family: var(--font-mono); font-size: .65rem; letter-spacing: .08em; margin: 0 0 9px; text-transform: uppercase; }
 .startup-page .project-tech { align-items: flex-start; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
-.startup-page .project-tech .tech-tag { display: inline-flex; line-height: 1.45; max-width: 100%; overflow-wrap: anywhere; padding: 10px 15px; white-space: normal; }
+.startup-page .project-tech .tech-tag { display: inline-flex; line-height: 1.45; max-width: 100%; overflow-wrap: anywhere; padding: 6px 8px; white-space: normal; }
 .light-theme .desktop-navigation .nav-item:hover, .light-theme .desktop-navigation .nav-item.active,
 .light-theme .mobile-nav-item:hover, .light-theme .mobile-nav-item.active { background: rgba(0,0,0,.08); border-radius: 999px; color: var(--ink); }
 .dark-theme .desktop-navigation .nav-item:hover, .dark-theme .desktop-navigation .nav-item.active,
