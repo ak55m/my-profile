@@ -129,8 +129,7 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 .scientist-visual .photo-frame img { filter: grayscale(72%) contrast(1.04); }
 .about-panel { border-top: 1px solid var(--line); margin: 0 auto; max-width: 980px; padding: 28px 0 0; text-align: left; }
 .about-panel > p:not(.section-kicker) { font-family: var(--font-display); font-size: clamp(1.45rem, 3vw, 2.35rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.38; }
-.about-panel a { color: inherit; text-decoration-color: var(--line); text-underline-offset: .16em; transition: text-decoration-color .2s ease; }
-.about-panel a:hover { text-decoration-color: var(--ink); }
+.about-panel a { color: inherit; text-decoration-color: var(--muted); text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
 .section-kicker, .eyebrow, .contact-label { color: var(--muted); font-family: var(--font-mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; }
 .research-path { border-top: 1px solid var(--line); gap: clamp(10px, 2vw, 28px); margin-top: 32px; padding-top: 22px; }
 .path-number, .publication-index { color: var(--accent); font-family: var(--font-mono); }
@@ -251,7 +250,7 @@ h1, h2, h3, h4, .section-title { font-family: var(--font-display); }
 .github-page .github-language-panel { margin-top: 16px; padding: 20px; }
 .github-page .github-language-panel h3 { color: var(--ink); font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin: 0 0 14px; text-align: left; }
 .github-language-list { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; margin: 0; padding: 0; }
-.github-language-chip { background: rgba(127,127,127,.06); border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: .82rem; line-height: 1.45; padding: 10px 16px; }
+.github-language-chip { background: rgba(127,127,127,.06); border: 1px solid var(--line); border-radius: 999px; color: var(--ink); font-size: .82rem; line-height: 1.45; padding: 6px 8px; }
 .github-language-empty { color: var(--muted); font-size: .85rem; margin: 0; }
 .github-contribution-panel {
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--gd-radius);
